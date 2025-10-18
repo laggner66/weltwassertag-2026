@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Weltwassertag 2026 - Gemeinsam für sauberes Wasser. Mit Sonnenkraft den Wasserkreislauf zurückholen.">
+    <meta name="keywords" content="Weltwassertag, World Water Day, 2026, Wasser, Water, Nachhaltigkeit, Sustainability">
+    <title>Weltwassertag 2026 | World Water Day 2026</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Animated Water Drops Background -->
+    <div class="water-drops">
+        <div class="drop"></div>
+        <div class="drop"></div>
+        <div class="drop"></div>
+        <div class="drop"></div>
+        <div class="drop"></div>
+        <div class="drop"></div>
+    </div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="de">
+            <span class="flag">🇩🇪</span> DE
+        </button>
+        <button class="lang-btn" data-lang="en">
+            <span class="flag">🇬🇧</span> EN
+        </button>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="badge-2026">2026</div>
+            <h1 class="main-title" data-i18n="title">Weltwassertag</h1>
+            <p class="date-text" data-i18n="date">22. März 2026</p>
+        </header>
+
+        <!-- Countdown Section -->
+        <section class="countdown-section">
+            <h2 class="countdown-title" data-i18n="countdown-title">Countdown zum Weltwassertag</h2>
+            <div class="countdown" id="countdown">
+                <div class="time-unit">
+                    <span class="time-value" id="days">0</span>
+                    <span class="time-label" data-i18n="days">Tage</span>
+                </div>
+                <div class="time-unit">
+                    <span class="time-value" id="hours">0</span>
+                    <span class="time-label" data-i18n="hours">Stunden</span>
+                </div>
+                <div class="time-unit">
+                    <span class="time-value" id="minutes">0</span>
+                    <span class="time-label" data-i18n="minutes">Minuten</span>
+                </div>
+                <div class="time-unit">
+                    <span class="time-value" id="seconds">0</span>
+                    <span class="time-label" data-i18n="seconds">Sekunden</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section -->
+        <section class="message-section">
+            <div class="message-card">
+                <p class="message-text problem" data-i18n="message1">
+                    Täglich verlieren Millionen Menschen den Zugang zu sauberem Wasser.
+                </p>
+                <p class="message-text consequence" data-i18n="message2">
+                    Landwirtschaft, Städte und ganze Ökosysteme verdorren.
+                </p>
+                <p class="message-text hope" data-i18n="message3">
+                    Doch über unseren Ozeanen verdunstet täglich genug Wasser,<br>
+                    um die ganze Menschheit zu versorgen.
+                </p>
+                <p class="message-text solution" data-i18n="message4">
+                    Wir holen diesen Kreislauf zurück – mit Sonnenkraft und Verstand.
+                </p>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="newsletter-card">
+                <i class="fas fa-envelope newsletter-icon"></i>
+                <h3 class="newsletter-title" data-i18n="newsletter-title">Bleiben Sie informiert</h3>
+                <p class="newsletter-desc" data-i18n="newsletter-desc">
+                    Erhalten Sie Updates und Neuigkeiten zum Weltwassertag 2026
+                </p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input 
+                        type="email" 
+                        class="email-input" 
+                        id="emailInput"
+                        data-i18n-placeholder="newsletter-placeholder"
+                        placeholder="Ihre E-Mail-Adresse"
+                        required
+                    >
+                    <button type="submit" class="submit-btn" data-i18n="newsletter-button">
+                        Anmelden
+                    </button>
+                </form>
+                <div class="newsletter-message" id="newsletterMessage"></div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <a href="https://www.weltwassertag.at" target="_blank" rel="noopener noreferrer" class="cta-button">
+                <span data-i18n="cta-button">Mehr erfahren</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+            <p class="cta-subtitle" data-i18n="cta-subtitle">
+                Entdecken Sie die Lösungen auf weltwassertag.at
+            </p>
+        </section>
+
+        <!-- Social Share Section -->
+        <section class="social-section">
+            <h3 class="social-title" data-i18n="social-title">Teilen Sie diese Botschaft</h3>
+            <div class="social-buttons">
+                <button class="social-btn facebook" data-share="facebook" title="Auf Facebook teilen">
+                    <i class="fab fa-facebook-f"></i>
+                </button>
+                <button class="social-btn twitter" data-share="twitter" title="Auf Twitter teilen">
+                    <i class="fab fa-twitter"></i>
+                </button>
+                <button class="social-btn linkedin" data-share="linkedin" title="Auf LinkedIn teilen">
+                    <i class="fab fa-linkedin-in"></i>
+                </button>
+                <button class="social-btn whatsapp" data-share="whatsapp" title="Per WhatsApp teilen">
+                    <i class="fab fa-whatsapp"></i>
+                </button>
+                <button class="social-btn email" data-share="email" title="Per E-Mail teilen">
+                    <i class="fas fa-envelope"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="footer-text">
+                <i class="fas fa-droplet"></i>
+                <span data-i18n="footer-text">Gemeinsam für eine nachhaltige Wasserzukunft</span>
+            </p>
+        </footer>
+    </div>
+
+    <script src="js/translations.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/newsletter.js"></script>
+    <script src="js/social.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
